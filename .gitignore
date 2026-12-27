@@ -1,0 +1,9 @@
+data/*.csv
+models/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.joblib
+*.h5
+*.keras
+*.pkl
